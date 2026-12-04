@@ -1,10 +1,10 @@
-﻿# Exile Hub
+# Exile Hub
 
-A free, community-driven, modular portal for **Path of Exile 2**: discover tools, plan characters, track the campaign, prepare endgame, calculate crafting and farming â€” in one place. It keeps working when external integrations are unavailable.
+A free, community-driven, modular portal for **Path of Exile 2**: discover tools, plan characters, track the campaign, prepare endgame, calculate crafting and farming — in one place. It keeps working when external integrations are unavailable.
 
 > This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
 
-**Status:** Phase 0 (foundation) complete. No tools are available yet â€” see [`docs/ROADMAP.md`](docs/ROADMAP.md). The name "Exile Hub" is provisional until trademark/domain checks are done.
+**Status:** Phase 0 (foundation) complete. No tools are available yet — see [`docs/ROADMAP.md`](docs/ROADMAP.md). The name "Exile Hub" is provisional until trademark/domain checks are done.
 
 ## Quick start
 
@@ -52,5 +52,4 @@ docs/               roadmap, ADRs, tasks, data sources
 
 ## License
 
-Not yet chosen (`UNLICENSED`). The owner must pick a license before the repository is made public â€” see `docs/tasks/current.md`.
-
+[MIT](LICENSE).

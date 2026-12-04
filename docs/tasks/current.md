@@ -1,8 +1,8 @@
-﻿# Current task
+# Current task
 
-- **Phase:** 0 â€” Foundation
-- **Status:** done (pending owner review) â€” 2026-12-04
-- **Next phase:** 1 â€” Portal (do NOT start before owner says so)
+- **Phase:** 0 — Foundation
+- **Status:** done (pending owner review) — 2026-12-04
+- **Next phase:** 1 — Portal (do NOT start before owner says so)
 
 ## Scope
 
@@ -19,7 +19,7 @@ None (empty repo at start).
 - [x] Diagnostic page shows the GGG non-affiliation disclaimer.
 - [x] `.env.example` has no secrets; README documents setup.
 - [x] CI workflow committed.
-- [ ] `pnpm test:e2e` â€” see "Verification status" below.
+- [ ] `pnpm test:e2e` — see "Verification status" below.
 
 ## Verification status
 
@@ -36,9 +36,9 @@ Updated by the agent after running commands; see bottom of this file.
 | --- | --- |
 | `pnpm lint` | pass |
 | `pnpm typecheck` | pass |
-| `pnpm test` | pass — 6 tests (registry uniqueness, slugs, status, ROADMAP sync) |
-| `pnpm build` | pass — routes `/`, `/_not-found` |
-| `pnpm test:e2e` | pass — 2 tests (desktop + 360px mobile, Chromium only) |
+| `pnpm test` | pass � 6 tests (registry uniqueness, slugs, status, ROADMAP sync) |
+| `pnpm build` | pass � routes `/`, `/_not-found` |
+| `pnpm test:e2e` | pass � 2 tests (desktop + 360px mobile, Chromium only) |
 | `pnpm format:check` | formatted with `pnpm format` |
 | CI workflow | committed, **not yet run on GitHub** (no remote yet) |
 
@@ -46,7 +46,6 @@ Not validated: Firefox/WebKit, GitHub Actions run, accessibility audit, LCP meas
 
 ## Open items for the owner
 
-- ~~Choose a license~~ — MIT chosen (2026-12-04).
-- Create the GitHub repo and push; confirm CI is green.
+- ~~Choose a license~~ - MIT chosen (2026-12-04), see `LICENSE`.
+- ~~Create the GitHub repo~~ - https://github.com/GuhMonarin/exile-hub (public). Confirm CI is green.
 - Trademark/domain check for "Exile Hub" before publishing.
-
