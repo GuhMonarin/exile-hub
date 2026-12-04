@@ -1,9 +1,9 @@
-{
+﻿{
   "name": "exile-hub",
   "version": "0.0.1",
   "private": true,
-  "description": "Exile Hub — community-driven, modular portal for Path of Exile 2 tools. Not affiliated with Grinding Gear Games.",
-  "license": "UNLICENSED",
+  "description": "Exile Hub â€” community-driven, modular portal for Path of Exile 2 tools. Not affiliated with Grinding Gear Games.",
+  "license": "MIT",
   "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=20.9.0"
@@ -42,3 +42,4 @@
     "vitest": "latest"
   }
 }
+
